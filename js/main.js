@@ -7,6 +7,67 @@
   "use strict";
 
   var revealObserver = null;
+  var dataLoadAttempts = 0;
+  var initialized = false;
+
+  function clearDataLoadError() {
+    var notice = document.getElementById("portfolio-data-error");
+    if (notice) notice.remove();
+  }
+
+  function showDataLoadError() {
+    if (document.getElementById("portfolio-data-error")) return;
+
+    var notice = document.createElement("div");
+    notice.id = "portfolio-data-error";
+    notice.className = "portfolio-data-error";
+    notice.setAttribute("role", "alert");
+
+    var message = document.createElement("p");
+    message.textContent =
+      "Portfolio details could not be loaded. Check your connection and try again.";
+    notice.appendChild(message);
+
+    var retryButton = document.createElement("button");
+    retryButton.className = "portfolio-data-error__retry";
+    retryButton.type = "button";
+    retryButton.textContent = "Try again";
+    retryButton.addEventListener("click", function () {
+      dataLoadAttempts = 0;
+      clearDataLoadError();
+      loadPortfolioData();
+    });
+    notice.appendChild(retryButton);
+
+    var main = document.getElementById("main") || document.body;
+    main.prepend(notice);
+  }
+
+  function hasPortfolioData(data) {
+    return Boolean(data && data.about && data.skills);
+  }
+
+  function loadPortfolioData() {
+    if (dataLoadAttempts >= 2) {
+      showDataLoadError();
+      return;
+    }
+
+    dataLoadAttempts += 1;
+    var script = document.createElement("script");
+    script.src = "data.js?v=4&retry=" + Date.now();
+    script.async = true;
+    script.onload = function () {
+      if (hasPortfolioData(window.PORTFOLIO_DATA)) {
+        clearDataLoadError();
+        bootstrap();
+      } else {
+        loadPortfolioData();
+      }
+    };
+    script.onerror = loadPortfolioData;
+    document.head.appendChild(script);
+  }
 
   function initScrollProgress() {
     var bar = document.getElementById("scroll-progress");
@@ -95,7 +156,14 @@
   }
 
   function bootstrap() {
-    var data = window.PORTFOLIO_DATA || {};
+    if (initialized) return;
+
+    var data = window.PORTFOLIO_DATA;
+    if (!hasPortfolioData(data)) {
+      loadPortfolioData();
+      return;
+    }
+    initialized = true;
 
     if (window.PortfolioTheme) window.PortfolioTheme.init(data);
     if (window.PortfolioNavbar) window.PortfolioNavbar.init(data);

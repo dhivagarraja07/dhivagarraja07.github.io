@@ -116,6 +116,32 @@ h4 {
   flex: 1 0 auto;
 }
 
+.portfolio-data-error {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: var(--space-6) auto;
+  padding: var(--space-5) var(--container-pad);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  text-align: center;
+}
+
+.portfolio-data-error p {
+  margin: 0 0 var(--space-4);
+}
+
+.portfolio-data-error__retry {
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-full);
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /* Editorial section rhythm */
 .section {
   position: relative;
