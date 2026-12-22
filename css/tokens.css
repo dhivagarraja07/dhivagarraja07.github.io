@@ -1,0 +1,205 @@
+/**
+ * Professional Executive Theme Tokens.
+ * Default: Deep Midnight Navy-Slate (#0B1220) with Glacier Sky-Blue (#38BDF8)
+ * and muted Champagne Gold (#E2B76A) — pairs seamlessly with the profile photo.
+ * Optional Light Mode toggle uses soft Cool Slate-Mist (#E5EBF2), never stark white.
+ */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-base: #0b1220;
+  --bg-surface: #121c2e;
+  --bg-surface-subtle: #172338;
+  --bg-surface-hover: #1d2b44;
+  --bg-glass: rgba(18, 28, 46, 0.78);
+  --bg-navbar: rgba(11, 18, 32, 0.82);
+  --bg-navbar-scrolled: rgba(11, 18, 32, 0.94);
+  --bg-tabbar: rgba(18, 28, 46, 0.9);
+  --bg-drawer: #121c2e;
+  --bg-scrim: rgba(4, 8, 16, 0.68);
+  --bg-chip: #1a2740;
+  --bg-dark-btn: #f1f5f9;
+  --bg-dark-btn-hover: #dce6f2;
+  --fg-dark-btn: #0b1220;
+
+  /* Signature Contact panel */
+  --contact-bg: linear-gradient(135deg, #101f38 0%, #162a4a 55%, #0e1c33 100%);
+  --contact-surface: rgba(255, 255, 255, 0.05);
+  --contact-surface-hover: rgba(56, 189, 248, 0.14);
+  --contact-border: rgba(148, 185, 224, 0.18);
+  --contact-border-hover: rgba(56, 189, 248, 0.55);
+  --contact-text: #f1f5f9;
+  --contact-muted: #b4c2d6;
+  --contact-accent: #7dd3fc;
+
+  /* Text */
+  --text-primary: #f1f5f9;
+  --text-secondary: #b4c2d6;
+  --text-muted: #8fa1b8;
+
+  /* Primary Accent: Glacier Sky-Blue */
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-deep: #0284c7;
+  --accent-gradient: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 55%, #60a5fa 100%);
+  --accent-contrast: #061220;
+  --accent-soft: rgba(56, 189, 248, 0.13);
+  --accent-soft-hover: rgba(56, 189, 248, 0.22);
+  --accent-ring: rgba(56, 189, 248, 0.52);
+  --accent-glow: rgba(56, 189, 248, 0.12);
+  --accent-dot: rgba(56, 189, 248, 0.52);
+
+  /* Warm Secondary Highlight: Muted Gold */
+  --highlight: #e2b76a;
+  --highlight-soft: rgba(226, 183, 106, 0.14);
+
+  /* Subtle ambient backdrop */
+  --aurora-1: rgba(56, 189, 248, 0.16);
+  --aurora-2: rgba(96, 165, 250, 0.12);
+  --aurora-3: rgba(226, 183, 106, 0.08);
+  --dot-grid: rgba(148, 185, 224, 0.12);
+
+  /* Borders & refined shadows */
+  --border-subtle: rgba(148, 185, 224, 0.12);
+  --border-strong: rgba(56, 189, 248, 0.34);
+  --shadow-sm: 0 2px 12px rgba(3, 8, 18, 0.34);
+  --shadow-card: 0 14px 36px -14px rgba(3, 8, 18, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.02);
+  --shadow-md: 0 24px 52px -18px rgba(2, 6, 16, 0.72);
+  --shadow-dock: 0 18px 42px -12px rgba(2, 6, 16, 0.68);
+
+  /* Badge tones (Achievements & Hackathons) */
+  --badge-bg: rgba(18, 28, 46, 0.9);
+  --badge-text: #f1f5f9;
+  --badge-border: rgba(56, 189, 248, 0.32);
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.75rem, 3.8vw, 2.35rem);
+  --text-3xl: clamp(2.25rem, 5.4vw, 3.85rem);
+
+  --leading-tight: 1.15;
+  --leading-normal: 1.62;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --container-max: 1180px;
+  --container-pad: clamp(1.125rem, 4vw, 2.25rem);
+  --navbar-height: 4.5rem;
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.35rem;
+  --radius-xl: 1.75rem;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.48, 0.64, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-reveal: 620ms;
+
+  /* Layers */
+  --z-tabbar: 80;
+  --z-scrim: 90;
+  --z-drawer: 95;
+  --z-navbar: 100;
+  --z-progress: 150;
+  --z-skip: 200;
+  --z-modal: 300;
+}
+
+/* Tinted cool slate-blue light toggle (soft & executive, not stark white) */
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-base: #e6ecf2;
+  --bg-surface: #f2f6fa;
+  --bg-surface-subtle: #dce4ec;
+  --bg-surface-hover: #d5e3f0;
+  --bg-glass: rgba(242, 246, 250, 0.85);
+  --bg-navbar: rgba(230, 236, 242, 0.84);
+  --bg-navbar-scrolled: rgba(242, 246, 250, 0.95);
+  --bg-tabbar: rgba(242, 246, 250, 0.92);
+  --bg-drawer: #f2f6fa;
+  --bg-scrim: rgba(11, 18, 32, 0.38);
+  --bg-chip: #dce4ec;
+  --bg-dark-btn: #0f1b2e;
+  --bg-dark-btn-hover: #1e314f;
+  --fg-dark-btn: #f1f5f9;
+
+  /* Signature Contact panel */
+  --contact-bg: linear-gradient(135deg, #0d1d33 0%, #142b4a 58%, #0f223b 100%);
+  --contact-surface: rgba(255, 255, 255, 0.06);
+  --contact-surface-hover: rgba(56, 189, 248, 0.16);
+  --contact-border: rgba(255, 255, 255, 0.14);
+  --contact-border-hover: rgba(125, 211, 252, 0.6);
+  --contact-text: #f1f5f9;
+  --contact-muted: #c2d0e0;
+  --contact-accent: #7dd3fc;
+
+  /* Text */
+  --text-primary: #0f1b2e;
+  --text-secondary: #32445c;
+  --text-muted: #4b5e76;
+
+  /* Primary Accent: Deep Steel Blue */
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-deep: #0c4a6e;
+  --accent-gradient: linear-gradient(135deg, #0369a1 0%, #0284c7 60%, #2563eb 100%);
+  --accent-contrast: #ffffff;
+  --accent-soft: #d5e6f2;
+  --accent-soft-hover: #c4dced;
+  --accent-ring: rgba(3, 105, 161, 0.42);
+  --accent-glow: rgba(3, 105, 161, 0.1);
+  --accent-dot: #86badb;
+
+  /* Secondary Highlight: Deep Bronze */
+  --highlight: #855618;
+  --highlight-soft: #ede1cc;
+
+  /* Ambient backdrop */
+  --aurora-1: rgba(3, 105, 161, 0.13);
+  --aurora-2: rgba(56, 189, 248, 0.14);
+  --aurora-3: rgba(133, 86, 24, 0.08);
+  --dot-grid: rgba(15, 27, 46, 0.11);
+
+  /* Borders & shadows */
+  --border-subtle: rgba(15, 27, 46, 0.11);
+  --border-strong: rgba(3, 105, 161, 0.3);
+  --shadow-sm: 0 2px 10px rgba(15, 27, 46, 0.06);
+  --shadow-card: 0 12px 30px -16px rgba(15, 27, 46, 0.14), 0 1px 3px rgba(15, 27, 46, 0.05);
+  --shadow-md: 0 22px 44px -18px rgba(15, 27, 46, 0.2), 0 4px 12px rgba(15, 27, 46, 0.06);
+  --shadow-dock: 0 16px 36px -16px rgba(15, 27, 46, 0.16);
+
+  /* Badge tones */
+  --badge-bg: rgba(242, 246, 250, 0.94);
+  --badge-text: #0f1b2e;
+  --badge-border: rgba(15, 27, 46, 0.12);
+}

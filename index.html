@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Dhivagar Raja, a B.Tech Computer Science and Engineering student building programming fundamentals and practical projects."
+    />
+    <link rel="canonical" href="https://dhivagarraja07.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dhivagarraja07.github.io/" />
+    <meta property="og:title" content="Dhivagar Raja | B.Tech CSE Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Dhivagar Raja, a B.Tech Computer Science and Engineering student building programming fundamentals and practical projects."
+    />
+    <meta
+      property="og:image"
+      content="https://dhivagarraja07.github.io/assets/profile.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dhivagar Raja | B.Tech CSE Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Dhivagar Raja, a B.Tech Computer Science and Engineering student building programming fundamentals and practical projects."
+    />
+    <meta
+      name="twitter:image"
+      content="https://dhivagarraja07.github.io/assets/profile.jpg"
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>Dhivagar Raja | B.Tech CSE Portfolio</title>
+
+    <!-- Prevent theme flash before stylesheets paint (default: dark navy) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio-theme-v3");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (_error) {}
+      })();
+    </script>
+
+    <!-- Editorial typography: Plus Jakarta Sans + Instrument Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/tabs.css?v=2" />
+    <link rel="stylesheet" href="css/skills.css" />
+    <link rel="stylesheet" href="css/certifications.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/achievements.css" />
+    <link rel="stylesheet" href="css/experience.css" />
+    <link rel="stylesheet" href="css/hackathons.css" />
+    <link rel="stylesheet" href="css/contact.css?v=2" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/site-extras.css?v=2" />
+
+    <!-- Content and scripts (deferred to preserve order without blocking paint) -->
+    <script src="data.js?v=3" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/navbar.js?v=2" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/hero.js" defer></script>
+    <script src="js/about.js" defer></script>
+    <script src="js/cert-store.js" defer></script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/achievements.js" defer></script>
+    <script src="js/certifications.js" defer></script>
+    <script src="js/skills.js" defer></script>
+    <script src="js/hackathons.js" defer></script>
+    <script src="js/experience.js" defer></script>
+    <script src="js/contact.js" defer></script>
+    <script src="js/tabs.js" defer></script>
+    <script src="js/filters.js" defer></script>
+    <script src="js/site-extras.js?v=2" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+    <a id="skip-link" class="skip-link" href="#main">Skip to content</a>
+
+    <header id="site-header" class="site-header">
+      <div class="container navbar">
+        <a class="navbar__brand" href="#top">
+          <span id="brand-mark" class="navbar__mark" aria-hidden="true">DR</span>
+          <span id="brand-name" class="navbar__name">Dhivagar Raja</span>
+        </a>
+
+        <nav id="desktop-nav" class="navbar__nav" aria-label="Primary navigation">
+          <ul id="desktop-nav-list" class="navbar__list"></ul>
+        </nav>
+
+        <div class="navbar__actions">
+          <a
+            id="navbar-resume-btn"
+            class="navbar__resume btn btn--primary"
+            href="assets/resume.pdf"
+            download
+            hidden
+          >
+            Download Resume
+          </a>
+
+          <button
+            id="theme-toggle"
+            class="icon-button theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+            title="Switch to light mode"
+          >
+            <!-- Sun icon (shown in dark mode) -->
+            <svg
+              class="theme-toggle__icon theme-toggle__icon--sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+
+            <!-- Moon icon (shown in light mode) -->
+            <svg
+              class="theme-toggle__icon theme-toggle__icon--moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            id="menu-toggle"
+            class="icon-button menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <span class="menu-toggle__bars" aria-hidden="true">
+              <span class="menu-toggle__bar"></span>
+              <span class="menu-toggle__bar"></span>
+              <span class="menu-toggle__bar"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile navigation overlay -->
+    <div id="mobile-scrim" class="mobile-scrim" aria-hidden="true"></div>
+    <nav
+      id="mobile-menu"
+      class="mobile-menu"
+      aria-label="Mobile navigation"
+      aria-hidden="true"
+    >
+      <ul id="mobile-nav-list" class="mobile-menu__list"></ul>
+    </nav>
+
+    <main id="main" class="page-main" tabindex="-1">
+      <!-- 1. Asymmetric Editorial Hero -->
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero__backdrop" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+        <div class="hero__orb hero__orb--three" aria-hidden="true"></div>
+
+        <div class="container hero__grid">
+          <div class="hero__content fade-up">
+            <span class="hero__eyebrow">
+              <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+              <span id="hero-eyebrow-text">B.Tech CSE · 2026–2030</span>
+            </span>
+
+            <h1 id="hero-title" class="hero__title">
+              Hi, I'm <span class="hero__name">Dhivagar Raja</span>
+            </h1>
+
+            <p id="hero-subtitle" class="hero__subtitle">
+              B.Tech CSE Student | 2026–2030
+            </p>
+
+            <p id="hero-tagline" class="hero__tagline">
+              Learning to code, one project at a time.
+            </p>
+
+            <div class="hero__actions">
+              <a
+                id="hero-cta-primary"
+                class="btn btn--primary"
+                href="#showcase"
+              >
+                View My Journey
+              </a>
+              <a
+                id="hero-cta-secondary"
+                class="btn btn--secondary"
+                href="#contact"
+              >
+                Contact Me
+              </a>
+              <a
+                id="hero-resume-btn"
+                class="btn btn--primary"
+                href="assets/resume.pdf"
+                download
+                hidden
+              >
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__media fade-up" style="--reveal-delay: 120ms">
+            <div class="hero__orbit-stage">
+              <span class="hero__ring" aria-hidden="true"></span>
+              <span class="hero__ring hero__ring--inner" aria-hidden="true"></span>
+
+              <div class="hero__avatar-frame">
+                <div id="hero-avatar" class="hero__avatar">
+                  <img
+                    class="hero__photo"
+                    src="assets/profile.jpg"
+                    alt="Dhivagar Raja"
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high"
+                  />
+                </div>
+              </div>
+
+              <span class="hero__float-chip" aria-hidden="true">2026–2030</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Editorial About Bento -->
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section__header fade-up">
+            <span class="section__eyebrow">Introduction</span>
+            <h2 id="about-title" class="section__title">About</h2>
+          </div>
+
+          <div class="about__layout">
+            <div class="card about__statement fade-up">
+              <p id="about-lead" class="about__lead"></p>
+              <div id="about-paragraphs" class="about__paragraphs"></div>
+            </div>
+
+            <aside
+              class="card about__snapshot fade-up"
+              style="--reveal-delay: 100ms"
+              aria-labelledby="about-snapshot-title"
+            >
+              <h3 id="about-snapshot-title" class="about__snapshot-title">
+                Profile Snapshot
+              </h3>
+              <ul id="about-highlights" class="about__highlights"></ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Asymmetric Sticky Vertical Index Rail + Showcase Panels -->
+      <section
+        id="showcase"
+        class="showcase"
+        aria-label="Portfolio directory"
+      >
+        <div class="container showcase__layout">
+          <aside class="index-rail" aria-label="Section index">
+            <p class="index-rail__eyebrow">Portfolio Index</p>
+            <div class="index-rail__scroll">
+              <div
+                id="showcase-tablist"
+                class="index-rail__list"
+                role="tablist"
+                aria-label="Portfolio sections"
+              ></div>
+            </div>
+          </aside>
+
+          <div class="showcase__panels">
+            <!-- Skills -->
+            <div
+              id="panel-skills"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-skills"
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="skills-title" class="tabpanel__heading">Skills</h2>
+                  <p id="skills-subheading" class="tabpanel__subheading"></p>
+                </div>
+              </div>
+              <div id="skills-meta" class="skills__meta"></div>
+              <div id="skills-grid" class="skills__grid"></div>
+            </div>
+
+            <!-- Certificates -->
+            <div
+              id="panel-certificates"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-certificates"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="certificates-title" class="tabpanel__heading">
+                    Certificates
+                  </h2>
+                </div>
+                <button
+                  id="add-certificate-btn"
+                  class="tabpanel__add-btn"
+                  type="button"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="M5 12h14"></path>
+                  </svg>
+                  Add Certificate
+                </button>
+              </div>
+              <div id="certificates-filters" class="content-filters" hidden>
+                <label class="content-filters__search">
+                  <span class="sr-only">Search certificates</span>
+                  <input
+                    id="certificates-search"
+                    type="search"
+                    placeholder="Search certificates"
+                  />
+                </label>
+                <div
+                  id="certificates-chips"
+                  class="content-filters__chips"
+                ></div>
+              </div>
+              <p
+                id="certificates-no-results"
+                class="content-filters__empty"
+                role="status"
+                hidden
+              ></p>
+              <div id="certifications-grid" class="certifications__grid"></div>
+            </div>
+
+            <!-- Extracurricular -->
+            <div
+              id="panel-extracurricular"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-extracurricular"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="extracurricular-title" class="tabpanel__heading">
+                    Extracurricular
+                  </h2>
+                </div>
+                <button
+                  id="add-extracurricular-btn"
+                  class="tabpanel__add-btn"
+                  type="button"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="M5 12h14"></path>
+                  </svg>
+                  Add Certificate
+                </button>
+              </div>
+              <div id="extracurricular-grid" class="certifications__grid"></div>
+            </div>
+
+            <!-- Hackathons -->
+            <div
+              id="panel-hackathons"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-hackathons"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="hackathons-title" class="tabpanel__heading">
+                    Hackathons
+                  </h2>
+                  <p id="hackathons-subheading" class="tabpanel__subheading"></p>
+                </div>
+                <button
+                  id="add-hackathon-btn"
+                  class="tabpanel__add-btn"
+                  type="button"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="M5 12h14"></path>
+                  </svg>
+                  Add Hackathon
+                </button>
+              </div>
+              <div id="hackathons-grid" class="hackathons__grid"></div>
+            </div>
+
+            <!-- Projects -->
+            <div
+              id="panel-projects"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-projects"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="projects-title" class="tabpanel__heading">
+                    Projects
+                  </h2>
+                </div>
+                <button
+                  id="add-project-btn"
+                  class="tabpanel__add-btn"
+                  type="button"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="M5 12h14"></path>
+                  </svg>
+                  Add Project
+                </button>
+              </div>
+              <div id="projects-filters" class="content-filters" hidden>
+                <label class="content-filters__search">
+                  <span class="sr-only">Search projects</span>
+                  <input
+                    id="projects-search"
+                    type="search"
+                    placeholder="Search projects"
+                  />
+                </label>
+                <div id="projects-chips" class="content-filters__chips"></div>
+              </div>
+              <p
+                id="projects-no-results"
+                class="content-filters__empty"
+                role="status"
+                hidden
+              ></p>
+              <div id="projects-grid" class="projects__grid"></div>
+            </div>
+
+            <!-- Achievements -->
+            <div
+              id="panel-achievements"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-achievements"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="achievements-panel-title" class="tabpanel__heading">
+                    Achievements
+                  </h2>
+                </div>
+              </div>
+              <div id="achievements-grid" class="achievements__grid"></div>
+            </div>
+
+            <!-- Experience -->
+            <div
+              id="panel-experience"
+              class="tabpanel"
+              role="tabpanel"
+              aria-labelledby="tab-experience"
+              hidden
+            >
+              <div class="tabpanel__header">
+                <div class="tabpanel__title-group">
+                  <h2 id="experience-title" class="tabpanel__heading">
+                    Experience
+                  </h2>
+                </div>
+              </div>
+              <div id="experience-list" class="experience__list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="github-repositories"
+        class="section github-repositories"
+        aria-labelledby="github-repositories-title"
+        hidden
+      >
+        <div class="container">
+          <div class="section__header fade-up">
+            <span class="section__eyebrow">On GitHub</span>
+            <h2
+              id="github-repositories-title"
+              class="section__title"
+            >
+              Latest Public Repositories
+            </h2>
+          </div>
+          <p
+            id="github-repositories-status"
+            class="github-repositories__status"
+            role="status"
+            aria-live="polite"
+          ></p>
+          <div
+            id="github-repositories-grid"
+            class="github-repositories__grid"
+          ></div>
+          <a
+            id="github-profile-link"
+            class="github-repositories__profile-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+          ></a>
+        </div>
+      </section>
+
+      <section
+        id="beyond-code"
+        class="section hobbies"
+        aria-labelledby="hobbies-title"
+        hidden
+      >
+        <div class="container">
+          <div class="section__header fade-up">
+            <span class="section__eyebrow">Beyond the Screen</span>
+            <h2 id="hobbies-title" class="section__title">Beyond Code</h2>
+          </div>
+          <div id="hobbies-grid" class="hobbies__grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. Signature Contact Banner -->
+      <section
+        id="contact"
+        class="section contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <div class="contact__panel fade-up">
+            <div class="contact__intro">
+              <span class="contact__eyebrow">Get In Touch</span>
+              <h2 id="contact-title" class="contact__title">Contact</h2>
+            </div>
+
+            <div class="contact__details">
+              <div id="contact-grid" class="contact__grid"></div>
+              <form
+                id="contact-form"
+                class="contact-form"
+                action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID"
+                method="post"
+                novalidate
+              >
+                <label class="contact-form__field">
+                  <span>Name</span>
+                  <input
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    maxlength="120"
+                    required
+                  />
+                </label>
+                <label class="contact-form__field">
+                  <span>Email</span>
+                  <input
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                  />
+                </label>
+                <label class="contact-form__field contact-form__field--message">
+                  <span>Message</span>
+                  <textarea name="message" rows="4" maxlength="5000" required></textarea>
+                </label>
+                <label class="contact-form__honeypot" aria-hidden="true">
+                  <span>Leave this field empty</span>
+                  <input
+                    name="_gotcha"
+                    type="text"
+                    tabindex="-1"
+                    autocomplete="off"
+                  />
+                </label>
+                <p
+                  id="contact-form-status"
+                  class="contact-form__status"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+                <button class="btn btn--primary contact-form__submit" type="submit">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span class="site-footer__brand">Dhivagar Raja</span>
+        <a class="site-footer__top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      type="button"
+      aria-label="Back to top"
+      hidden
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="m18 15-6-6-6 6"></path>
+      </svg>
+    </button>
+
+    <!-- Shared accessible modal / lightbox (Certificates, Projects & Achievements) -->
+    <div
+      id="media-modal"
+      class="media-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="media-modal-title"
+      hidden
+    >
+      <div class="media-modal__dialog">
+        <div class="media-modal__top">
+          <div class="media-modal__header">
+            <span id="media-modal-badge" class="media-modal__badge" hidden></span>
+            <h3 id="media-modal-title" class="media-modal__title"></h3>
+            <p id="media-modal-meta" class="media-modal__meta" hidden></p>
+          </div>
+
+          <button
+            id="media-modal-close"
+            class="icon-button media-modal__close"
+            type="button"
+            aria-label="Close modal"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div id="media-modal-media" class="media-modal__media" hidden>
+          <button
+            id="media-modal-prev"
+            class="media-modal__gallery-btn media-modal__gallery-btn--prev"
+            type="button"
+            aria-label="Previous image"
+            hidden
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+          </button>
+          <img id="media-modal-img" class="media-modal__img" alt="" />
+          <button
+            id="media-modal-next"
+            class="media-modal__gallery-btn media-modal__gallery-btn--next"
+            type="button"
+            aria-label="Next image"
+            hidden
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+          <span id="media-modal-counter" class="media-modal__counter" hidden></span>
+        </div>
+
+        <p
+          id="media-modal-description"
+          class="media-modal__description"
+          hidden
+        ></p>
+
+        <div id="media-modal-footer" class="media-modal__footer" hidden>
+          <a
+            id="media-modal-action"
+            class="media-modal__action"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open full size
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden file input for attaching a photo to an existing card -->
+    <input
+      id="quick-photo-input"
+      type="file"
+      accept="image/*"
+      class="sr-only"
+      aria-label="Upload certificate photo"
+    />
+
+    <!-- Direct in-browser certificate upload modal -->
+    <div
+      id="cert-upload-modal"
+      class="media-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cert-upload-heading"
+      hidden
+    >
+      <div class="media-modal__dialog">
+        <div class="media-modal__top">
+          <div class="media-modal__header">
+            <h3 id="cert-upload-heading" class="media-modal__title">
+              Add Certificate
+            </h3>
+            <p class="media-modal__meta">
+              Pick a certificate photo directly from your device.
+            </p>
+          </div>
+
+          <button
+            id="cert-upload-close"
+            class="icon-button media-modal__close"
+            type="button"
+            aria-label="Close add certificate form"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <form id="cert-upload-form" class="upload-form" novalidate>
+          <div id="cert-upload-dropzone" class="upload-dropzone">
+            <input
+              id="cert-upload-file"
+              class="upload-dropzone__input"
+              type="file"
+              accept="image/*"
+              aria-label="Choose certificate image"
+            />
+            <svg
+              class="upload-dropzone__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <p class="upload-dropzone__text">Click or drop certificate image</p>
+            <p class="upload-dropzone__hint">JPG, PNG, or WebP</p>
+          </div>
+
+          <div id="cert-upload-preview" class="upload-preview" hidden>
+            <img
+              id="cert-upload-preview-img"
+              class="upload-preview__img"
+              alt="Selected certificate preview"
+            />
+          </div>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">Section</span>
+              <select id="cert-upload-section" class="upload-field__select">
+                <option value="certificates">Certificates</option>
+                <option value="extracurricular">Extracurricular</option>
+              </select>
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">Date (optional)</span>
+              <input
+                id="cert-upload-date"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. 20 Dec 2026"
+              />
+            </label>
+            <label class="upload-field">
+              <span class="upload-field__label">Category (optional)</span>
+              <input
+                id="cert-upload-category"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. Programming, Course"
+              />
+            </label>
+          </div>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Title</span>
+            <input
+              id="cert-upload-title-input"
+              class="upload-field__input"
+              type="text"
+              placeholder="Certificate title"
+            />
+          </label>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">Issued by (optional)</span>
+              <input
+                id="cert-upload-issuer"
+                class="upload-field__input"
+                type="text"
+                placeholder="Organisation or platform"
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label"
+                >Skills (comma-separated, optional)</span
+              >
+              <input
+                id="cert-upload-skills"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. Python, SQL"
+              />
+            </label>
+          </div>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Description (optional)</span>
+            <textarea
+              id="cert-upload-description"
+              class="upload-field__textarea"
+              placeholder="Short note about the certificate"
+            ></textarea>
+          </label>
+
+          <p id="cert-upload-error" class="upload-error" hidden></p>
+
+          <p class="upload-note">
+            Saved locally in this browser (IndexedDB). Because GitHub Pages is
+            static, copy the image into
+            <code>assets/certificates/</code> and add it to
+            <code>data.js</code> for everyone to see it online.
+          </p>
+
+          <div class="upload-actions">
+            <button
+              id="cert-upload-cancel"
+              class="cert-card__secondary-btn"
+              type="button"
+            >
+              Cancel
+            </button>
+            <button class="cert-card__btn" type="submit">
+              Save Certificate
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Direct in-browser project upload modal -->
+    <div
+      id="project-upload-modal"
+      class="media-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="project-upload-heading"
+      hidden
+    >
+      <div class="media-modal__dialog">
+        <div class="media-modal__top">
+          <div class="media-modal__header">
+            <h3 id="project-upload-heading" class="media-modal__title">
+              Add Project
+            </h3>
+            <p class="media-modal__meta">
+              Add a project screenshot and links directly from your device.
+            </p>
+          </div>
+
+          <button
+            id="project-upload-close"
+            class="icon-button media-modal__close"
+            type="button"
+            aria-label="Close add project form"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <form id="project-upload-form" class="upload-form" novalidate>
+          <div id="project-upload-dropzone" class="upload-dropzone">
+            <input
+              id="project-upload-file"
+              class="upload-dropzone__input"
+              type="file"
+              accept="image/*"
+              aria-label="Choose project screenshot"
+            />
+            <svg
+              class="upload-dropzone__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <p class="upload-dropzone__text">Click or drop project image</p>
+            <p class="upload-dropzone__hint">JPG, PNG, or WebP (optional)</p>
+          </div>
+
+          <div id="project-upload-preview" class="upload-preview" hidden>
+            <img
+              id="project-upload-preview-img"
+              class="upload-preview__img"
+              alt="Selected project preview"
+            />
+          </div>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Project Name *</span>
+            <input
+              id="project-upload-name"
+              class="upload-field__input"
+              type="text"
+              placeholder="e.g. Student Tracker"
+              required
+            />
+          </label>
+
+          <label class="upload-field">
+            <span class="upload-field__label"
+              >Tools / Technologies (comma-separated, optional)</span
+            >
+            <input
+              id="project-upload-tools"
+              class="upload-field__input"
+              type="text"
+              placeholder="e.g. Python, C, HTML"
+            />
+          </label>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Category (optional)</span>
+            <input
+              id="project-upload-category"
+              class="upload-field__input"
+              type="text"
+              placeholder="e.g. Programming, Hackathon"
+            />
+          </label>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">GitHub Link (optional)</span>
+              <input
+                id="project-upload-github"
+                class="upload-field__input"
+                type="url"
+                placeholder="https://github.com/..."
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">Live Link (optional)</span>
+              <input
+                id="project-upload-live"
+                class="upload-field__input"
+                type="url"
+                placeholder="https://..."
+              />
+            </label>
+          </div>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Description (optional)</span>
+            <textarea
+              id="project-upload-description"
+              class="upload-field__textarea"
+              placeholder="What does this project do?"
+            ></textarea>
+          </label>
+
+          <p id="project-upload-error" class="upload-error" hidden></p>
+
+          <p class="upload-note">
+            Saved locally in this browser (IndexedDB). Because GitHub Pages is
+            static, copy the image into <code>assets/projects/</code> and add
+            the entry to <code>data.js</code> for everyone to see it online.
+          </p>
+
+          <div class="upload-actions">
+            <button
+              id="project-upload-cancel"
+              class="cert-card__secondary-btn"
+              type="button"
+            >
+              Cancel
+            </button>
+            <button class="cert-card__btn" type="submit">Save Project</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Direct in-browser hackathon upload modal (multiple photos + PPTX/PDF) -->
+    <div
+      id="hackathon-upload-modal"
+      class="media-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="hackathon-upload-heading"
+      hidden
+    >
+      <div class="media-modal__dialog">
+        <div class="media-modal__top">
+          <div class="media-modal__header">
+            <h3 id="hackathon-upload-heading" class="media-modal__title">
+              Add Hackathon
+            </h3>
+            <p class="media-modal__meta">
+              Add multiple photos and a PPTX/PDF presentation directly from your
+              device.
+            </p>
+          </div>
+
+          <button
+            id="hackathon-upload-close"
+            class="icon-button media-modal__close"
+            type="button"
+            aria-label="Close add hackathon form"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <form id="hackathon-upload-form" class="upload-form" novalidate>
+          <div id="hackathon-upload-dropzone" class="upload-dropzone">
+            <input
+              id="hackathon-upload-photos"
+              class="upload-dropzone__input"
+              type="file"
+              accept="image/*"
+              multiple
+              aria-label="Choose hackathon photos"
+            />
+            <svg
+              class="upload-dropzone__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <p class="upload-dropzone__text">
+              Click or drop one or more photos
+            </p>
+            <p class="upload-dropzone__hint">
+              Certificate, project screenshots, or team photos (JPG, PNG, WebP)
+            </p>
+          </div>
+
+          <div
+            id="hackathon-upload-thumbs"
+            class="upload-thumbs"
+            hidden
+          ></div>
+
+          <div class="upload-field">
+            <span class="upload-field__label"
+              >Presentation File — PPTX or PDF (optional)</span
+            >
+            <div class="upload-file-row">
+              <label class="cert-card__secondary-btn" for="hackathon-upload-deck">
+                Choose PPTX / PDF
+              </label>
+              <input
+                id="hackathon-upload-deck"
+                type="file"
+                accept=".pptx,.ppt,.pdf"
+                class="sr-only"
+              />
+              <span
+                id="hackathon-upload-deck-name"
+                class="upload-file-name"
+              ></span>
+            </div>
+          </div>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">Hackathon Name *</span>
+              <input
+                id="hackathon-upload-title"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. BUILDX Hackathon"
+                required
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">Badge (optional)</span>
+              <input
+                id="hackathon-upload-badge"
+                class="upload-field__input"
+                type="text"
+                placeholder="Participant, Winner, Finalist..."
+              />
+            </label>
+          </div>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">Organiser (optional)</span>
+              <input
+                id="hackathon-upload-organiser"
+                class="upload-field__input"
+                type="text"
+                placeholder="College or organisation"
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">Date (optional)</span>
+              <input
+                id="hackathon-upload-date"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. November 2026"
+              />
+            </label>
+          </div>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label">Project Name (optional)</span>
+              <input
+                id="hackathon-upload-project"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. SecureFlow"
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">Team (optional)</span>
+              <input
+                id="hackathon-upload-team"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. Team Nexora"
+              />
+            </label>
+          </div>
+
+          <div class="upload-grid">
+            <label class="upload-field">
+              <span class="upload-field__label"
+                >Topics / Tools (comma-separated, optional)</span
+              >
+              <input
+                id="hackathon-upload-tools"
+                class="upload-field__input"
+                type="text"
+                placeholder="e.g. API Security, Python"
+              />
+            </label>
+
+            <label class="upload-field">
+              <span class="upload-field__label">External Link (optional)</span>
+              <input
+                id="hackathon-upload-url"
+                class="upload-field__input"
+                type="url"
+                placeholder="https://github.com/..."
+              />
+            </label>
+          </div>
+
+          <label class="upload-field">
+            <span class="upload-field__label">Description (optional)</span>
+            <textarea
+              id="hackathon-upload-description"
+              class="upload-field__textarea"
+              placeholder="Short summary of what you built"
+            ></textarea>
+          </label>
+
+          <p id="hackathon-upload-error" class="upload-error" hidden></p>
+
+          <p class="upload-note">
+            Saved locally in this browser (IndexedDB). Because GitHub Pages is
+            static, copy files into <code>assets/hackathons/</code> and add the
+            entry to <code>data.js</code> for everyone to see it online.
+          </p>
+
+          <div class="upload-actions">
+            <button
+              id="hackathon-upload-cancel"
+              class="cert-card__secondary-btn"
+              type="button"
+            >
+              Cancel
+            </button>
+            <button class="cert-card__btn" type="submit">Save Hackathon</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
